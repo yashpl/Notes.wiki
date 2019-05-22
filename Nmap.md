@@ -4,4 +4,4 @@
 
 -sV -> Enumerate all versions
 
--oA <file name> -> Output all formats 
+-oA `file name` -> Output all formats 
