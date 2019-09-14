@@ -22,3 +22,8 @@ Refer RFC document for more, search exploits for info gained.
 **Anonymous login -**
 
 `ldapsearch -x -h <IP>`
+
+
+## General - tools
+
+* [pspy](https://github.com/DominicBreuker/pspy) - Monitor linux processes without root permissions
