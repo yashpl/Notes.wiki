@@ -22,4 +22,6 @@
 
 `reset`
 
+* `vhd` files ( Virtual Hard Disks ) can be viewed by - `7z l <name of vhd >`
 
+* `vhd` files can be mounted through this command `guestmount --add <name of vhd> --inspector --ro -v <target directory ` ; Here `--ro` is used for read only.
