@@ -36,6 +36,7 @@ or enable secret cisco123
 
 ### Type 7
 Crack password [here](http://www.ifm.net.nz/cookbooks/passwordcracker.html) (Will crack for sure)
+
 this means the password will  be encrypted when router store it in Run/Start Files using Vigenere cipher
 which any website with type7 reverser can crack it in less than one second
 
